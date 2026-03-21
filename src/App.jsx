@@ -25,7 +25,7 @@ function App() {
                 <div className="profile-img-container">
                     <img src={photo} alt="프로필" className="profile-img" /> {/* 사진을 화면에 표시합니다 */}
                 </div>
-                <h1>홍길동</h1>
+                <h1>홍용기</h1>
                 <p className="job-title">AI 비즈니스 전문가 & 개발자</p>
             </header>
 
@@ -57,7 +57,7 @@ function App() {
             </section>
 
             <footer className="footer">
-                <p>&copy; 2026 홍길동. All rights reserved.</p>
+                <p>&copy; 2026 홍용기. All rights reserved.</p>
             </footer>
         </div>
     )
